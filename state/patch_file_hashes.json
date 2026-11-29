@@ -335,9 +335,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "d1dfbcb0be2024b8c869846b1fc52c49",
-      "com.google.android.youtube": "5b1dfbc181159acb15bd0903e8423297",
-      "shared": "cda4a28daf389fcf9c2a265a0011c814"
+      "com.google.android.apps.youtube.music": "6bcafabb55edf9730b27b779a4aa3530",
+      "com.google.android.youtube": "3cfad92f0d1a42cc802976c134b33c0d",
+      "shared": "784bc21b8ca9b40b19b4d5f97194a341"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
@@ -410,7 +410,7 @@
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     },
     "stable": {
-      "com.google.android.apps.photos": "63b1209d4e165ee57de3dfe54644cdbc",
+      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     }
   },

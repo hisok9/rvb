@@ -1,7 +1,7 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.19.0-dev.8",
-    "beta_date": "2026-11-27T15:31:01Z",
+    "beta": "v1.19.0-dev.9",
+    "beta_date": "2026-11-29T07:28:18Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
@@ -18,8 +18,8 @@
     "stable_date": "2026-03-23T06:50:11Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.5.0-dev.3",
-    "beta_date": "2026-11-28T08:30:19Z",
+    "beta": "v2.5.0-dev.5",
+    "beta_date": "2026-11-29T12:28:55Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -41,8 +41,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RookieEnough/De-Vanced",
-    "stable": "v1.6.4",
-    "stable_date": "2026-11-04T16:34:58Z"
+    "stable": "v1.6.5",
+    "stable_date": "2026-11-29T08:57:44Z"
   },
   "SysAdminDoc/HushGram": {
     "beta": "",
@@ -135,8 +135,8 @@
     "stable_date": "2026-10-04T18:45:44Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.90.0-dev.5",
-    "beta_date": "2026-11-29T00:07:55Z",
+    "beta": "v1.91.0-dev.1",
+    "beta_date": "2026-11-29T10:29:31Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
