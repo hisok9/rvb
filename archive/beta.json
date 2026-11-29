@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-11-29T07:16:57Z"
+    "publishedAt": "2026-11-29T13:53:56Z"
   },
   "files": {
     "youtube-music-morphe-module-v9.20.53-arm-v7a.zip": {
@@ -1345,10 +1345,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1360,6 +1360,7 @@
         "Bypass image region restrictions",
         "Bypass link redirects",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change header",
         "Change picture-in-picture actions",
@@ -1445,7 +1446,6 @@
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
-        "Restore old Cast behavior",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -1479,8 +1479,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-morphe-module-v21.30.216-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -1495,10 +1495,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1510,6 +1510,7 @@
         "Bypass image region restrictions",
         "Bypass link redirects",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change header",
         "Change picture-in-picture actions",
@@ -1595,7 +1596,6 @@
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
-        "Restore old Cast behavior",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -1629,8 +1629,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-morphe-v21.30.216-arm-v7a.apk": {
       "name": "youtube-morphe",
@@ -1645,10 +1645,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1660,6 +1660,7 @@
         "Bypass image region restrictions",
         "Bypass link redirects",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change header",
         "Change picture-in-picture actions",
@@ -1746,7 +1747,6 @@
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
-        "Restore old Cast behavior",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -1780,8 +1780,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-morphe-v21.30.216-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -1796,10 +1796,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1811,6 +1811,7 @@
         "Bypass image region restrictions",
         "Bypass link redirects",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change header",
         "Change picture-in-picture actions",
@@ -1897,7 +1898,6 @@
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
-        "Restore old Cast behavior",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -1931,8 +1931,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-music-morphe-module-v9.30.53-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -1947,10 +1947,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2015,8 +2015,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-music-morphe-module-v9.30.53-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2031,10 +2031,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2099,8 +2099,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-music-morphe-v9.30.53-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2115,10 +2115,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2184,8 +2184,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "youtube-music-morphe-v9.30.53-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -2200,10 +2200,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2269,8 +2269,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260414",
-      "publishedAt": "2026-11-28T13:43:47Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-11-29T13:53:35Z"
     },
     "google-photos-devanced-v7.92.0.977185651-arm-v7a.apk": {
       "name": "google-photos-devanced",
