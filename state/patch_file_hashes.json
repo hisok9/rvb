@@ -254,8 +254,8 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.shervinkoushan.anyTracker": "9930d897175c80e8a07d6581efa8e97e",
-      "shared": "03ee10bbbb20579665be4d1433cb3c3c"
+      "com.shervinkoushan.anyTracker": "ba53cbfd6178fa04bd6dec37629b0150",
+      "shared": "ea401e7c168367af4cdf7a15cd74b85a"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
