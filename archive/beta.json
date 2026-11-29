@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-11-28T16:55:12Z"
+    "publishedAt": "2026-11-29T07:16:57Z"
   },
   "files": {
     "youtube-music-morphe-module-v9.20.53-arm-v7a.zip": {
@@ -2707,10 +2707,10 @@
       "subVariant": "Clone",
       "packageName": "com.instagram.android.piko",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.6.mpp"
+        "crimera/patches-3.12.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.6"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
       ],
       "appliedPatches": [
         "Add settings",
@@ -2765,6 +2765,7 @@
         "More options on post",
         "More options on profile",
         "Open links externally",
+        "Pause Reels watch history",
         "Recommended flags",
         "Remove empty bottom space",
         "Resume Reels after scrolling",
@@ -2782,8 +2783,8 @@
         "Disable Play Store updates",
         "Clone"
       ],
-      "originBuild": "260398",
-      "publishedAt": "2026-11-23T15:31:03Z"
+      "originBuild": "260417",
+      "publishedAt": "2026-11-29T07:16:25Z"
     },
     "instagram-piko-module-v456.0.0.53.78-arm64-v8a.zip": {
       "name": "instagram-piko",
@@ -2798,10 +2799,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.6.mpp"
+        "crimera/patches-3.12.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.6"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
       ],
       "appliedPatches": [
         "Add settings",
@@ -2856,6 +2857,7 @@
         "More options on post",
         "More options on profile",
         "Open links externally",
+        "Pause Reels watch history",
         "Recommended flags",
         "Remove empty bottom space",
         "Resume Reels after scrolling",
@@ -2872,8 +2874,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260398",
-      "publishedAt": "2026-11-23T15:31:03Z"
+      "originBuild": "260417",
+      "publishedAt": "2026-11-29T07:16:25Z"
     },
     "instagram-piko-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-piko",
@@ -2888,10 +2890,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.6.mpp"
+        "crimera/patches-3.12.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.6"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
       ],
       "appliedPatches": [
         "Add settings",
@@ -2946,6 +2948,7 @@
         "More options on post",
         "More options on profile",
         "Open links externally",
+        "Pause Reels watch history",
         "Recommended flags",
         "Remove empty bottom space",
         "Resume Reels after scrolling",
@@ -2962,8 +2965,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260398",
-      "publishedAt": "2026-11-23T15:31:03Z"
+      "originBuild": "260417",
+      "publishedAt": "2026-11-29T07:16:25Z"
     }
   }
 }
