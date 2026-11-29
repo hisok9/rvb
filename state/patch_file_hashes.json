@@ -406,11 +406,11 @@
   },
   "rookieenough/de-vanced": {
     "beta": {
-      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
+      "com.google.android.apps.photos": "c474bde9d57c2236e05e7a93221c6ea3",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     },
     "stable": {
-      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
+      "com.google.android.apps.photos": "c474bde9d57c2236e05e7a93221c6ea3",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     }
   },
