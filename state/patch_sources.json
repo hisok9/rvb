@@ -140,8 +140,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.90.0",
-    "stable_date": "2026-11-29T00:24:24Z"
+    "stable": "v1.91.0",
+    "stable_date": "2026-11-29T20:34:26Z"
   },
   "instafel/pc-rel": {
     "beta": "",
