@@ -175,8 +175,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "5df7b5a1b1bdb5c710388aee80067a0e",
-      "shared": "6ccafded56314f48911b6f97e2bc2042"
+      "com.truecaller": "661b65376e35659f7e2592bb2b4cecff",
+      "shared": "99c2a24a13383c33168ca8ec9ea4e4dc"
     },
     "stable": {
       "com.truecaller": "bda011eeac7fdb93360ab8bf9c464422",
@@ -254,8 +254,8 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.shervinkoushan.anyTracker": "09d7d45b604ef92c0966fb72b0eb7127",
-      "shared": "c77b21a848010bdac2aabdc3f0717ceb"
+      "com.shervinkoushan.anyTracker": "19d1ca12dcc39a2ad3e0658ba2758841",
+      "shared": "d63e94e62725277a1f57c77a6e7351d8"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -335,9 +335,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "6bcafabb55edf9730b27b779a4aa3530",
-      "com.google.android.youtube": "3cfad92f0d1a42cc802976c134b33c0d",
-      "shared": "784bc21b8ca9b40b19b4d5f97194a341"
+      "com.google.android.apps.youtube.music": "0a73834130ad88f1ae4421f803810525",
+      "com.google.android.youtube": "245049f7991e31080f723560723c7f26",
+      "shared": "eadd18730d480df1c4207cf11edc099b"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
@@ -453,8 +453,8 @@
   "sysadmindoc/hushgram": {
     "beta": {},
     "stable": {
-      "com.instagram.android": "c923074034752d32a0aece6d9a153755",
-      "shared": "f31d3e1aa95b8084eab49d3e01c1aa55"
+      "com.instagram.android": "e9ff997695c82ecf9c14e36bd5d71de4",
+      "shared": "c4316b8f8cd561d11d9cf573c51fa5d2"
     }
   },
   "sysadmindoc/hushmessenger": {
