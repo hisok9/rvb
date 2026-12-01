@@ -175,7 +175,7 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "661b65376e35659f7e2592bb2b4cecff",
+      "com.truecaller": "1c49e1d8ddf577be9dc96c7a6d581bbe",
       "shared": "99c2a24a13383c33168ca8ec9ea4e4dc"
     },
     "stable": {
@@ -335,9 +335,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "0a73834130ad88f1ae4421f803810525",
-      "com.google.android.youtube": "245049f7991e31080f723560723c7f26",
-      "shared": "eadd18730d480df1c4207cf11edc099b"
+      "com.google.android.apps.youtube.music": "1f25cadf0ce3c17f9ae37a2690f1956b",
+      "com.google.android.youtube": "55f621983bfee016f4caa4f19ae73d81",
+      "shared": "3a03ed60f0d09fd663e47bb72ffe7ded"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
