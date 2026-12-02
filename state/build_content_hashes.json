@@ -36,8 +36,8 @@
     "youtube-morphe-v21.20.405-arm-v7a": "2aee79d54baf005f944ce172d97d0416",
     "google-photos-rushiranpise-v7.97.0.997578476-arm64-v8a": "2bb23e9ab7f2370b096a19d033fc328a",
     "google-photos-rushiranpise-v7.97.0.997578476-arm-v7a": "a458916f23020a6a7e34165fa461ca4f",
-    "anytracker-hxreborn-v7.5.6-arm-v7a": "294e7e4b6f14599b145620d56299b68f",
-    "anytracker-hxreborn-v7.5.6-arm64-v8a": "294e7e4b6f14599b145620d56299b68f",
+    "anytracker-hxreborn-v7.5.6-arm-v7a": "c7cd40f66dd89865845dfc089cfbaa18",
+    "anytracker-hxreborn-v7.5.6-arm64-v8a": "c7cd40f66dd89865845dfc089cfbaa18",
     "linkedin-michii-v4.1.1259-arm64-v8a": "d6e3a1467639cbb72a0b7701c8ad5c9b",
     "linkedin-michii-v4.1.1259-arm-v7a": "1fb323ea73f0eb0d7019196a6f69171e",
     "camscanner-rushiranpise-v7.24.5.2608200000-arm-v7a": "853a3e4422318989402737ffdf19c8b9",
@@ -87,6 +87,8 @@
     "instagram-hushgram-v456.0.0.53.78-arm64-v8a": "e5b61c0dbdd2783600c8a20b6d0e7b36",
     "truecaller-heval99-v26.45.5-arm64-v8a": "e742e3bd2057e8e327187e94256fac74",
     "truecaller-heval99-v26.45.5-arm-v7a": "525b8a5e6bc7dca90e3f3bf435368b71",
-    "instagram-hushgram-v457.0.0.55.73-arm64-v8a": "599f9e07f2e9f74a92fed5aa932f8a01"
+    "instagram-hushgram-v457.0.0.55.73-arm64-v8a": "599f9e07f2e9f74a92fed5aa932f8a01",
+    "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a": "7d3ca129056b9c140bcd7bd8a9fc9dc6",
+    "google-photos-akashsriram-v8.3.0.1032258758-arm-v7a": "f2df3a39b8aa1cbe96784cfd177456c9"
   }
 }
