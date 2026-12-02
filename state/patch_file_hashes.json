@@ -17,8 +17,8 @@
   "akash-sriram/morphe-google-photos": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.photos": "e605462c67660db4932e16e466c992c2",
-      "shared": "38be9df14e7e796bc4be389a6a7c5618"
+      "com.google.android.apps.photos": "bdceb2c2ef98c1dea818817a27d3bd22",
+      "shared": "04d5197d575f3a40e9426ab78d72b80f"
     }
   },
   "anddea/revanced-patches": {
@@ -175,8 +175,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "1c49e1d8ddf577be9dc96c7a6d581bbe",
-      "shared": "99c2a24a13383c33168ca8ec9ea4e4dc"
+      "com.truecaller": "50a0d89bd6ec6cb4dc5d742e0c2a5443",
+      "shared": "d0b3e4797c4bb4439e0b6886306a91de"
     },
     "stable": {
       "com.truecaller": "bda011eeac7fdb93360ab8bf9c464422",
@@ -255,7 +255,7 @@
     "beta": {},
     "stable": {
       "com.shervinkoushan.anyTracker": "fb5c08024fdbf71456c16813167db42f",
-      "shared": "2be4575471b57ff13f88fe2f85748708"
+      "shared": "904f38937fa78e70319da29da1af098e"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -335,9 +335,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "1f25cadf0ce3c17f9ae37a2690f1956b",
-      "com.google.android.youtube": "55f621983bfee016f4caa4f19ae73d81",
-      "shared": "3a03ed60f0d09fd663e47bb72ffe7ded"
+      "com.google.android.apps.youtube.music": "fed8c8eb013f4afa918997957f23f224",
+      "com.google.android.youtube": "99bad0db1eadcaee1dd2de9a96266b70",
+      "shared": "f5b13fde5d6f6c915b9ba3e9c2bac414"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
