@@ -18,13 +18,13 @@
     "stable_date": "2026-03-23T06:50:11Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.5.0-dev.11",
-    "beta_date": "2026-12-03T12:45:15Z",
+    "beta": "v2.5.0-dev.12",
+    "beta_date": "2026-12-04T07:33:28Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
-    "stable": "v2.4.0",
-    "stable_date": "2026-11-26T08:15:22Z"
+    "stable": "v2.5.0",
+    "stable_date": "2026-12-04T08:52:51Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.1-dev.1",
@@ -108,13 +108,13 @@
     "stable_date": "2026-10-22T16:40:51Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.3.0-dev.10",
-    "beta_date": "2026-12-04T00:13:45Z",
+    "beta": "v3.3.0-dev.11",
+    "beta_date": "2026-12-04T13:22:20Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
-    "stable": "v3.2.0",
-    "stable_date": "2026-11-22T21:30:36Z"
+    "stable": "v3.3.0",
+    "stable_date": "2026-12-04T13:35:55Z"
   },
   "heyymichii/michii-patches": {
     "beta": "v1.2.0-dev.3",
@@ -140,8 +140,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.96.0",
-    "stable_date": "2026-12-03T07:17:18Z"
+    "stable": "v1.97.0",
+    "stable_date": "2026-12-04T07:34:59Z"
   },
   "instafel/pc-rel": {
     "beta": "",
