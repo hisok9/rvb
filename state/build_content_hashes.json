@@ -1,9 +1,5 @@
 {
   "beta": {
-    "youtube-morphe-v21.20.405-arm64-v8a": "aca4d5efec5d55e5eee1799ebadc6c1f",
-    "youtube-morphe-v21.20.405-arm-v7a": "061fa4333ac86daa3d43f09b7a09a35c",
-    "youtube-music-morphe-v9.20.53-arm-v7a": "730f431e65db9359f8272e39a355f765",
-    "youtube-music-morphe-v9.20.53-arm64-v8a": "63e6c61f6e7ae1cd6cd6d30e9a678a1c",
     "instagram-piko-v452.1.0.53.64-arm64-v8a": "0697da4de8aee24efbc68c3b187589b9",
     "instagram-piko-clone-v452.1.0.53.64-arm64-v8a": "dc4bcf5755ace912f6634ede0e66bae3",
     "youtube-morphe-v21.30.216-arm64-v8a": "4b12d259e6d195402f7dd0497b6b7b96",
@@ -32,10 +28,6 @@
     "instagram-piko-v447.0.0.55.81-arm64-v8a": "c661c5ea8677fc82dc1ffc271a6813be",
     "google-maps-bearinmindcat-v26.36.04.973607363-arm-v7a": "d3f5ac885f14984438a2448f8c7f6ee1",
     "google-maps-bearinmindcat-v26.36.04.973607363-arm64-v8a": "c073d57d0a1c3f27fbb52dd1df03174e",
-    "youtube-music-morphe-v9.20.53-arm-v7a": "d63ab17e3a8681f2d2e7f18ba51a1c81",
-    "youtube-music-morphe-v9.20.53-arm64-v8a": "85794d6ab2ad6ac70c4a831744954cd4",
-    "youtube-morphe-v21.20.405-arm64-v8a": "53218f667e4fd62e33e081a57ec8c69e",
-    "youtube-morphe-v21.20.405-arm-v7a": "2aee79d54baf005f944ce172d97d0416",
     "google-photos-rushiranpise-v7.97.0.997578476-arm64-v8a": "2bb23e9ab7f2370b096a19d033fc328a",
     "google-photos-rushiranpise-v7.97.0.997578476-arm-v7a": "a458916f23020a6a7e34165fa461ca4f",
     "anytracker-hxreborn-v7.5.6-arm-v7a": "c7cd40f66dd89865845dfc089cfbaa18",
