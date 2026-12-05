@@ -1,0 +1,13 @@
+patches-source = "heval99/Heval-Morphe-Patches"
+brand = "heval99"
+
+[CamScanner-heval]
+enabled = true
+pkg-name = "com.intsig.camscanner"
+app-name = "CamScanner"
+# base APK pinned — the only version heval99/Heval-Morphe-Patches declares support for
+version = "7.24.5.2608200000"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator"
+uptodown-dlurl = "https://camscanner-pdf-creator.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner"
+apkcombo-dlurl = "https://apkcombo.com/camscanner/com.intsig.camscanner"

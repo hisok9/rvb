@@ -17,3 +17,16 @@ patches-source = "Akash-Sriram/morphe-google-photos"
 included-patches = "'GmsCore support'"
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos"
 uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
+
+# ---- camscanner-heval.toml ----
+
+[CamScanner-heval]
+enabled = true
+pkg-name = "com.intsig.camscanner"
+app-name = "CamScanner"
+patches-source = "heval99/Heval-Morphe-Patches"
+version = "7.24.5.2608200000"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator"
+uptodown-dlurl = "https://camscanner-pdf-creator.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner"
+apkcombo-dlurl = "https://apkcombo.com/camscanner/com.intsig.camscanner"

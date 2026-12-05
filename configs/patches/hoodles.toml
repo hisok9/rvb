@@ -119,7 +119,7 @@ apkcombo-dlurl = "https://apkcombo.com/ventusky/cz.ackee.ventusky"
 archive-dlurl = "https://archive.org/download/geologically/apks/cz.ackee.ventusky"
 
 [CamScanner-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.intsig.camscanner"
 app-name = "CamScanner"
 # base APK pinned — the only version hoo-dles/morphe-patches v1.46.0 declares support for
