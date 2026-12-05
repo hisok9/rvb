@@ -1,5 +1,17 @@
 {
   "patches-version": "beta",
+  "CamScanner-heval": {
+    "patches-source": "heval99/Heval-Morphe-Patches",
+    "brand": "heval99",
+    "enabled": true,
+    "pkg-name": "com.intsig.camscanner",
+    "app-name": "CamScanner",
+    "version": "7.29.6.2611250000",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator",
+    "uptodown-dlurl": "https://camscanner-pdf-creator.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner",
+    "apkcombo-dlurl": "https://apkcombo.com/camscanner/com.intsig.camscanner"
+  },
   "Instagram-brosssh": {
     "enabled": false,
     "pkg-name": "com.instagram.android",

@@ -45,6 +45,18 @@
     "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
     "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
+  "CamScanner-heval": {
+    "patches-source": "heval99/Heval-Morphe-Patches",
+    "brand": "heval99",
+    "enabled": true,
+    "pkg-name": "com.intsig.camscanner",
+    "app-name": "CamScanner",
+    "version": "7.29.6.2611250000",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator",
+    "uptodown-dlurl": "https://camscanner-pdf-creator.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner",
+    "apkcombo-dlurl": "https://apkcombo.com/camscanner/com.intsig.camscanner"
+  },
   "Duolingo-hoodles": {
     "patches-source": "hoo-dles/morphe-patches",
     "brand": "hoodles",
@@ -56,22 +68,10 @@
     "apkpure-dlurl": "https://apkpure.com/duolingo-learn-languages/com.duolingo",
     "apkcombo-dlurl": "https://apkcombo.com/duolingo/com.duolingo"
   },
-  "CamScanner-hoodles": {
-    "patches-source": "hoo-dles/morphe-patches",
-    "brand": "hoodles",
-    "enabled": false,
-    "pkg-name": "com.intsig.camscanner",
-    "app-name": "CamScanner",
-    "version": "7.20.0.2606230000",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator",
-    "uptodown-dlurl": "https://camscanner-pdf-creator.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner",
-    "apkcombo-dlurl": "https://apkcombo.com/camscanner/com.intsig.camscanner"
-  },
   "AnyTracker-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.shervinkoushan.anyTracker",
     "app-name": "AnyTracker",
     "version": "7.5.6",
@@ -241,18 +241,6 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/microsoft-corporation/microsoft-edge",
     "uptodown-dlurl": "https://microsoft-edge.en.uptodown.com/android"
   },
-  "CamScanner-rushiranpise": {
-    "patches-source": "rushiranpise/morphe-patches",
-    "brand": "rushiranpise",
-    "enabled": false,
-    "pkg-name": "com.intsig.camscanner",
-    "app-name": "CamScanner",
-    "version": "7.24.5.2608200000",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator",
-    "uptodown-dlurl": "https://camscanner-pdf-creator.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner",
-    "apkcombo-dlurl": "https://apkcombo.com/camscanner/com.intsig.camscanner"
-  },
   "Truecaller-Paresh": {
     "enabled": false,
     "pkg-name": "com.truecaller",
@@ -277,7 +265,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
@@ -289,7 +277,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "YouTubeMusic-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -302,7 +290,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTube-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
