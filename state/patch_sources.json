@@ -18,8 +18,8 @@
     "stable_date": "2026-03-23T06:50:11Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.5.0-dev.12",
-    "beta_date": "2026-12-04T07:33:28Z",
+    "beta": "v2.6.0-dev.1",
+    "beta_date": "2026-12-05T10:50:17Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -90,8 +90,8 @@
     "stable_date": "2026-10-25T06:39:44Z"
   },
   "crimera/piko": {
-    "beta": "v3.12.0-dev.7",
-    "beta_date": "2026-11-29T05:53:48Z",
+    "beta": "v3.12.0-dev.8",
+    "beta_date": "2026-12-05T07:59:56Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
