@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-04T01:04:51Z"
+    "publishedAt": "2026-12-05T07:35:09Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -3139,6 +3139,64 @@
       ],
       "originBuild": "260426",
       "publishedAt": "2026-12-03T15:29:13Z"
+    },
+    "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
+      "name": "camscanner-heval99",
+      "version": "7.29.6.2611250000",
+      "appKey": "camscanner",
+      "appName": "CamScanner",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.intsig.camscanner",
+      "patchSources": [
+        "heval99/patches-3.3.0-dev.11.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.11"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable telemetry",
+        "Enable Premium",
+        "Fix cloud sync",
+        "Hide piracy warning",
+        "Remove PDF watermark"
+      ],
+      "originBuild": "260431",
+      "publishedAt": "2026-12-05T07:34:54Z"
+    },
+    "camscanner-heval99-v7.29.6.2611250000-arm-v7a.apk": {
+      "name": "camscanner-heval99",
+      "version": "7.29.6.2611250000",
+      "appKey": "camscanner",
+      "appName": "CamScanner",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.intsig.camscanner",
+      "patchSources": [
+        "heval99/patches-3.3.0-dev.11.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.11"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable telemetry",
+        "Enable Premium",
+        "Fix cloud sync",
+        "Hide piracy warning",
+        "Remove PDF watermark"
+      ],
+      "originBuild": "260431",
+      "publishedAt": "2026-12-05T07:34:54Z"
     }
   }
 }
