@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-05T07:35:09Z"
+    "publishedAt": "2026-12-05T13:55:04Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -1761,13 +1761,14 @@
       "subVariant": "Clone",
       "packageName": "com.instagram.android.piko",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.7.mpp"
+        "crimera/patches-3.12.0-dev.8.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.8"
       ],
       "appliedPatches": [
         "Add settings",
+        "Change app icon",
         "Change like animation",
         "Copy comment",
         "Custom emoji font",
@@ -1788,6 +1789,7 @@
         "Disable stories",
         "Disable story flipping",
         "Disable swipe to create",
+        "Disable swipe-up quick reactions",
         "Disable typing status",
         "Disable video autoplay",
         "Download media",
@@ -1797,6 +1799,7 @@
         "Focus Lock",
         "Friendship status indicator",
         "Hidden chats",
+        "Hide Reels comment bar",
         "Hide Reels follow button",
         "Hide feed posts",
         "Hide group creation button on sharesheet",
@@ -1837,8 +1840,8 @@
         "Disable Play Store updates",
         "Clone"
       ],
-      "originBuild": "260417",
-      "publishedAt": "2026-11-29T07:16:25Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "instagram-piko-module-v456.0.0.53.78-arm64-v8a.zip": {
       "name": "instagram-piko",
@@ -1853,13 +1856,14 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.7.mpp"
+        "crimera/patches-3.12.0-dev.8.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.8"
       ],
       "appliedPatches": [
         "Add settings",
+        "Change app icon",
         "Change like animation",
         "Copy comment",
         "Custom emoji font",
@@ -1880,6 +1884,7 @@
         "Disable stories",
         "Disable story flipping",
         "Disable swipe to create",
+        "Disable swipe-up quick reactions",
         "Disable typing status",
         "Disable video autoplay",
         "Download media",
@@ -1889,6 +1894,7 @@
         "Focus Lock",
         "Friendship status indicator",
         "Hidden chats",
+        "Hide Reels comment bar",
         "Hide Reels follow button",
         "Hide feed posts",
         "Hide group creation button on sharesheet",
@@ -1928,8 +1934,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260417",
-      "publishedAt": "2026-11-29T07:16:25Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "instagram-piko-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-piko",
@@ -1944,13 +1950,14 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.7.mpp"
+        "crimera/patches-3.12.0-dev.8.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.8"
       ],
       "appliedPatches": [
         "Add settings",
+        "Change app icon",
         "Change like animation",
         "Copy comment",
         "Custom emoji font",
@@ -1971,6 +1978,7 @@
         "Disable stories",
         "Disable story flipping",
         "Disable swipe to create",
+        "Disable swipe-up quick reactions",
         "Disable typing status",
         "Disable video autoplay",
         "Download media",
@@ -1980,6 +1988,7 @@
         "Focus Lock",
         "Friendship status indicator",
         "Hidden chats",
+        "Hide Reels comment bar",
         "Hide Reels follow button",
         "Hide feed posts",
         "Hide group creation button on sharesheet",
@@ -2019,8 +2028,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260417",
-      "publishedAt": "2026-11-29T07:16:25Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "truecaller-heval99-module-v26.46.7-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -2197,10 +2206,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2334,8 +2343,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -2350,10 +2359,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2486,8 +2495,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -2502,10 +2511,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2638,8 +2647,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2654,10 +2663,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2791,8 +2800,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2807,10 +2816,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2869,6 +2878,7 @@
         "Scrobbling",
         "Settings menu filter",
         "Skip silence",
+        "Smart downloads",
         "Sonos Cast",
         "SoundProof",
         "SponsorBlock",
@@ -2878,8 +2888,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2894,10 +2904,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2955,6 +2965,7 @@
         "Scrobbling",
         "Settings menu filter",
         "Skip silence",
+        "Smart downloads",
         "Sonos Cast",
         "SoundProof",
         "SponsorBlock",
@@ -2964,8 +2975,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2980,10 +2991,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -3041,6 +3052,7 @@
         "Scrobbling",
         "Settings menu filter",
         "Skip silence",
+        "Smart downloads",
         "Sonos Cast",
         "SoundProof",
         "SponsorBlock",
@@ -3050,8 +3062,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -3066,10 +3078,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -3128,6 +3140,7 @@
         "Scrobbling",
         "Settings menu filter",
         "Skip silence",
+        "Smart downloads",
         "Sonos Cast",
         "SoundProof",
         "SponsorBlock",
@@ -3137,8 +3150,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260426",
-      "publishedAt": "2026-12-03T15:29:13Z"
+      "originBuild": "260432",
+      "publishedAt": "2026-12-05T13:54:32Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
