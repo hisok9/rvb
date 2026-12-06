@@ -1,7 +1,7 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.20.0-dev.6",
-    "beta_date": "2026-12-06T05:50:56Z",
+    "beta": "v1.20.0-dev.7",
+    "beta_date": "2026-12-06T15:05:47Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
@@ -50,8 +50,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.23",
-    "stable_date": "2026-11-30T10:31:16Z"
+    "stable": "v0.0.24",
+    "stable_date": "2026-12-06T14:45:18Z"
   },
   "VenusIsJaded/Venus-Patches": {
     "beta": "",
@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
-    "stable": "v3.11.1",
-    "stable_date": "2026-11-10T12:59:39Z"
+    "stable": "v3.12.0",
+    "stable_date": "2026-12-06T15:00:52Z"
   },
   "dh6k/morphe-patches": {
     "beta": "v1.10.0-dev.4",
@@ -149,8 +149,8 @@
     "blocked": false,
     "host": "github",
     "repo": "instafel/pc-rel",
-    "stable": "5c71688-4.7.0",
-    "stable_date": "2026-12-03T16:56:29Z"
+    "stable": "f443c43-4.7.0",
+    "stable_date": "2026-12-06T15:59:27Z"
   },
   "kveld9/kveld-morphe-patches": {
     "beta": "v2.12.0-experimental.5",
