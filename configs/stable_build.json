@@ -48,7 +48,7 @@
   "CamScanner-heval": {
     "patches-source": "heval99/Heval-Morphe-Patches",
     "brand": "heval99",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.intsig.camscanner",
     "app-name": "CamScanner",
     "version": "7.29.6.2611250000",
@@ -71,7 +71,7 @@
   "AnyTracker-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.shervinkoushan.anyTracker",
     "app-name": "AnyTracker",
     "version": "7.5.6",
