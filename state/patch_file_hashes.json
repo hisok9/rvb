@@ -104,7 +104,7 @@
   "crimera/piko": {
     "beta": {
       "com.instagram.android": "9c2eeb167efdff30f769f46ca3e93d0a",
-      "shared": "3a18882ec98a70e8dda70aeffdc83f13"
+      "shared": "d137aa2f035da05edb86a97ec52307f7"
     },
     "stable": {
       "com.instagram.android": "c13b67ded64f5888dbca1c35c14977ad",
@@ -175,8 +175,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
-      "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
+      "com.intsig.camscanner": "a959dc074cee933c96ea1d51f6d80b6e",
+      "com.truecaller": "0f5195315a5e25145fe86369801d7d7d",
+      "shared": "9c5cf2a6137270b3c783c030bcc69225"
     },
     "stable": {
       "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
