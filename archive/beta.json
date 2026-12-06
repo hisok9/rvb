@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-06T07:26:42Z"
+    "publishedAt": "2026-12-06T14:05:10Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -2206,10 +2206,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2318,6 +2318,7 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
@@ -2343,8 +2344,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -2359,10 +2360,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2470,6 +2471,7 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
@@ -2495,8 +2497,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -2511,10 +2513,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2622,6 +2624,7 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
@@ -2647,8 +2650,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2663,10 +2666,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2775,6 +2778,7 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
@@ -2800,8 +2804,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2816,17 +2820,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -2876,6 +2880,7 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Skip silence",
         "Smart downloads",
@@ -2888,8 +2893,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2904,17 +2909,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -2963,6 +2968,7 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Skip silence",
         "Smart downloads",
@@ -2975,8 +2981,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2991,17 +2997,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -3050,6 +3056,7 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Skip silence",
         "Smart downloads",
@@ -3062,8 +3069,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -3078,17 +3085,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -3138,6 +3145,7 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Skip silence",
         "Smart downloads",
@@ -3150,8 +3158,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260432",
-      "publishedAt": "2026-12-05T13:54:32Z"
+      "originBuild": "260434",
+      "publishedAt": "2026-12-06T14:04:40Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
