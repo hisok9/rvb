@@ -175,9 +175,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.intsig.camscanner": "a959dc074cee933c96ea1d51f6d80b6e",
-      "com.truecaller": "0f5195315a5e25145fe86369801d7d7d",
-      "shared": "9c5cf2a6137270b3c783c030bcc69225"
+      "com.intsig.camscanner": "70b1e0817a9cac41f747d658b8c22dbf",
+      "com.truecaller": "b39f53b3a9cca20b129819b3b7302fdd",
+      "shared": "48839363269f1662e8fbd8431cb6449b"
     },
     "stable": {
       "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
@@ -255,8 +255,8 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.shervinkoushan.anyTracker": "e71392d4f1c12b435bd77dda23a15c4d",
-      "shared": "94fae8f1dc6250cbb60cf1a9ecfadfea"
+      "com.shervinkoushan.anyTracker": "7be567574b6e975792073f5eb7770832",
+      "shared": "18f998ccfd0649adea750ac60e3fd9d7"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -336,9 +336,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "249d9be43c552b7b400b0c5003382224",
-      "com.google.android.youtube": "0ddd2825b16c649445aeb41c8fcfa7d8",
-      "shared": "5ffd36d7c07aac834750222255d738ad"
+      "com.google.android.apps.youtube.music": "4d7da27957388733fb1500765c711940",
+      "com.google.android.youtube": "18e0084fb579062966b050182d5656e4",
+      "shared": "14948fc6463575086263a53845354b0b"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
