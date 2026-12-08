@@ -255,8 +255,8 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.shervinkoushan.anyTracker": "7be567574b6e975792073f5eb7770832",
-      "shared": "18f998ccfd0649adea750ac60e3fd9d7"
+      "com.shervinkoushan.anyTracker": "7f011224ccc0dfa89e8f8f51eb6d61ee",
+      "shared": "9f7dd6a6ef5e6fdb9315d504f261e4ab"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -336,8 +336,8 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "64eba3cc83700d657f976453fcb9e787",
-      "com.google.android.youtube": "4a28d021aa2ea941e9ddef98e78923f8",
+      "com.google.android.apps.youtube.music": "659f5adefb2500547326df642b566baf",
+      "com.google.android.youtube": "9fdb8dd036634e25178a2d90c779f1f8",
       "shared": "cd15294fe214ca9474569fb778ffe00e"
     },
     "stable": {
