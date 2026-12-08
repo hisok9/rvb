@@ -336,9 +336,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "4d7da27957388733fb1500765c711940",
-      "com.google.android.youtube": "18e0084fb579062966b050182d5656e4",
-      "shared": "14948fc6463575086263a53845354b0b"
+      "com.google.android.apps.youtube.music": "64eba3cc83700d657f976453fcb9e787",
+      "com.google.android.youtube": "4a28d021aa2ea941e9ddef98e78923f8",
+      "shared": "cd15294fe214ca9474569fb778ffe00e"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
