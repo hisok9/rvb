@@ -23,7 +23,9 @@
     "youtube-morphe-v21.35.448-arm64-v8a": "58a6e02d87b729ef55bc93335519be87",
     "youtube-morphe-v21.35.448-arm-v7a": "a125942461d2a36943be4da7d007c612",
     "camscanner-heval99-v7.29.6.2611250000-arm-v7a": "57db2e33d46c48b121c79834df68ef81",
-    "camscanner-heval99-v7.29.6.2611250000-arm64-v8a": "ba208247ea73a39f13f3ef9996f9ae87"
+    "camscanner-heval99-v7.29.6.2611250000-arm64-v8a": "ba208247ea73a39f13f3ef9996f9ae87",
+    "truecaller-heval99-v26.47.6-arm64-v8a": "e32bfd5c64b7563ef232b3a4ba957659",
+    "truecaller-heval99-v26.47.6-arm-v7a": "ca9e61ae95bd21a129f1baa3186ef69d"
   },
   "stable": {
     "instagram-piko-clone-v447.0.0.55.81-arm64-v8a": "1a10cd6eec62a7234e3d9744c7c26d8a",
