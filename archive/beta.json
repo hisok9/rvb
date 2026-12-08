@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-08T02:45:32Z"
+    "publishedAt": "2026-12-08T10:59:15Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -1586,168 +1586,6 @@
       "originBuild": "260415",
       "publishedAt": "2026-11-28T16:54:50Z"
     },
-    "truecaller-heval99-module-v26.45.5-arm-v7a.zip": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0-dev.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.5"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260415",
-      "publishedAt": "2026-11-28T16:54:50Z"
-    },
-    "truecaller-heval99-module-v26.45.5-arm64-v8a.zip": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0-dev.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.5"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260415",
-      "publishedAt": "2026-11-28T16:54:50Z"
-    },
-    "truecaller-heval99-v26.45.5-arm-v7a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0-dev.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.5"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "GmsCore support",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260415",
-      "publishedAt": "2026-11-28T16:54:50Z"
-    },
-    "truecaller-heval99-v26.45.5-arm64-v8a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0-dev.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.5"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "GmsCore support",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260415",
-      "publishedAt": "2026-11-28T16:54:50Z"
-    },
     "instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-piko-clone",
       "version": "456.0.0.53.78",
@@ -2206,10 +2044,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2234,6 +2072,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -2346,8 +2185,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -2362,10 +2201,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2390,6 +2229,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -2501,8 +2341,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -2517,10 +2357,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2545,6 +2385,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -2656,8 +2497,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2672,10 +2513,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2700,6 +2541,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -2812,8 +2654,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2828,10 +2670,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2901,8 +2743,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2917,10 +2759,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2989,8 +2831,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -3005,10 +2847,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -3077,8 +2919,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -3093,10 +2935,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.4.mpp"
+        "MorpheApp/patches-2.6.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -3166,8 +3008,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260435",
-      "publishedAt": "2026-12-07T16:27:57Z"
+      "originBuild": "260437",
+      "publishedAt": "2026-12-08T10:58:43Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
