@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-08T16:03:05Z"
+    "publishedAt": "2026-12-08T20:26:14Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -3082,10 +3082,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.4.mpp"
+        "heval99/patches-3.4.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.5"
       ],
       "appliedPatches": [
         "Disable ads",
@@ -3106,8 +3106,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260436",
-      "publishedAt": "2026-12-08T02:45:14Z"
+      "originBuild": "260439",
+      "publishedAt": "2026-12-08T20:25:53Z"
     },
     "truecaller-heval99-v26.47.6-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -3122,10 +3122,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.4.mpp"
+        "heval99/patches-3.4.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.5"
       ],
       "appliedPatches": [
         "Disable ads",
@@ -3147,8 +3147,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260436",
-      "publishedAt": "2026-12-08T02:45:14Z"
+      "originBuild": "260439",
+      "publishedAt": "2026-12-08T20:25:53Z"
     },
     "truecaller-heval99-v26.47.6-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3163,10 +3163,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.4.mpp"
+        "heval99/patches-3.4.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.5"
       ],
       "appliedPatches": [
         "Disable ads",
@@ -3188,8 +3188,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260436",
-      "publishedAt": "2026-12-08T02:45:14Z"
+      "originBuild": "260439",
+      "publishedAt": "2026-12-08T20:25:53Z"
     },
     "truecaller-heval99-module-v26.47.6-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -3204,10 +3204,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.4.mpp"
+        "heval99/patches-3.4.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.5"
       ],
       "appliedPatches": [
         "Disable ads",
@@ -3228,8 +3228,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260436",
-      "publishedAt": "2026-12-08T02:45:14Z"
+      "originBuild": "260439",
+      "publishedAt": "2026-12-08T20:25:53Z"
     }
   }
 }
