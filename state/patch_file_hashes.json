@@ -175,9 +175,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.intsig.camscanner": "144e51c5e9bc0d582ad1a42666794efc",
-      "com.truecaller": "0dcb5a1856ca0059a9b58dc2f6fe332b",
-      "shared": "48839363269f1662e8fbd8431cb6449b"
+      "com.intsig.camscanner": "fca92111f19f4404aaa1e51c791131ac",
+      "com.truecaller": "23710bb258da2813ea26fa1d22b48de0",
+      "shared": "9c5cf2a6137270b3c783c030bcc69225"
     },
     "stable": {
       "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
