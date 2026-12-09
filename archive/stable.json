@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-08T20:36:25Z"
+    "publishedAt": "2026-12-09T00:00:01Z"
   },
   "files": {
     "camscanner-hoodles-v7.20.0.2606230000-arm-v7a.apk": {
@@ -3923,78 +3923,12 @@
       "originBuild": "260396",
       "publishedAt": "2026-11-23T00:53:38Z"
     },
-    "instagram-instafel-v456.1.0.56.78-arm64-v8a.apk": {
-      "name": "instagram-instafel",
-      "version": "456.1.0.56.78",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-aa5afbc.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/aa5afbc-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger"
-      ],
-      "originBuild": "260386",
-      "publishedAt": "2026-11-20T13:59:48Z"
-    },
     "instagram-instafel-clone-v456.1.0.56.78-arm-v7a.apk": {
       "name": "instagram-instafel-clone",
       "version": "456.1.0.56.78",
       "appKey": "instagram",
       "appName": "Instagram",
       "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": "Clone",
-      "subVariant": null,
-      "packageName": "com.instafel.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-aa5afbc.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/aa5afbc-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger",
-        "Clone General",
-        "Replace Instagram Strings"
-      ],
-      "originBuild": "260386",
-      "publishedAt": "2026-11-20T13:59:48Z"
-    },
-    "instagram-instafel-clone-v456.1.0.56.78-arm64-v8a.apk": {
-      "name": "instagram-instafel-clone",
-      "version": "456.1.0.56.78",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
       "fileType": "APK",
       "brandKey": "instafel",
       "brandName": "Instafel",
@@ -5892,8 +5826,8 @@
         "Clone General",
         "Replace Instagram Strings"
       ],
-      "originBuild": "260440",
-      "publishedAt": "2026-12-08T20:36:02Z"
+      "originBuild": "260441",
+      "publishedAt": "2026-12-08T23:59:38Z"
     },
     "instagram-instafel-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-instafel",
@@ -5924,8 +5858,8 @@
         "Change Home Long Click",
         "Add App Trigger"
       ],
-      "originBuild": "260440",
-      "publishedAt": "2026-12-08T20:36:02Z"
+      "originBuild": "260441",
+      "publishedAt": "2026-12-08T23:59:38Z"
     }
   }
 }
