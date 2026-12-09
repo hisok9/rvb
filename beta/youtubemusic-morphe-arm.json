@@ -1,6 +1,6 @@
 {
-  "version": "v9.35.54 (patches dev.6.mpp)",
-  "versionCode": 260438,
+  "version": "v9.35.54 (patches dev.7.mpp)",
+  "versionCode": 260443,
   "zipUrl": "https://github.com/hisok9/rvb/releases/download/beta/youtube-music-morphe-module-v9.35.54-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/hisok9/rvb/update/changelogs/260438.md"
+  "changelog": "https://raw.githubusercontent.com/hisok9/rvb/update/changelogs/260443.md"
 }
