@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-10T14:25:39Z"
+    "publishedAt": "2026-12-11T15:02:26Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -2044,10 +2044,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2106,6 +2106,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "GmsCore support",
         "Hide Shorts components",
         "Hide ads",
@@ -2187,8 +2188,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -2203,10 +2204,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2265,6 +2266,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "Hide Shorts components",
         "Hide ads",
         "Hide autoplay preview",
@@ -2345,8 +2347,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -2361,10 +2363,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2423,6 +2425,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "Hide Shorts components",
         "Hide ads",
         "Hide autoplay preview",
@@ -2503,8 +2506,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2519,10 +2522,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2581,6 +2584,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "GmsCore support",
         "Hide Shorts components",
         "Hide ads",
@@ -2662,8 +2666,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2678,10 +2682,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2752,8 +2756,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2768,10 +2772,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2841,8 +2845,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2857,10 +2861,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2930,8 +2934,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -2946,10 +2950,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -3020,8 +3024,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-10T14:25:11Z"
+      "originBuild": "260445",
+      "publishedAt": "2026-12-11T15:01:51Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
