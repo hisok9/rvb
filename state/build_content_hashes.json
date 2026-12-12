@@ -23,7 +23,9 @@
     "camscanner-heval99-v7.29.6.2611250000-arm-v7a": "57db2e33d46c48b121c79834df68ef81",
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a": "ba208247ea73a39f13f3ef9996f9ae87",
     "truecaller-heval99-v26.47.6-arm64-v8a": "3057eef9e545d233d92e2d5ee15a76f0",
-    "truecaller-heval99-v26.47.6-arm-v7a": "fc24bc58f18679deecc28e4dfa8a95cc"
+    "truecaller-heval99-v26.47.6-arm-v7a": "fc24bc58f18679deecc28e4dfa8a95cc",
+    "truecaller-heval99-v26.48.7-arm64-v8a": "081c28a735a6851519965947186832d1",
+    "truecaller-heval99-v26.48.7-arm-v7a": "e7e58495eb53ac20dd6c0f5142a309b1"
   },
   "stable": {
     "instagram-piko-clone-v447.0.0.55.81-arm64-v8a": "1a10cd6eec62a7234e3d9744c7c26d8a",
