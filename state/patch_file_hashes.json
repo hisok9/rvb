@@ -17,8 +17,8 @@
   "akash-sriram/morphe-google-photos": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.photos": "bdceb2c2ef98c1dea818817a27d3bd22",
-      "shared": "04d5197d575f3a40e9426ab78d72b80f"
+      "com.google.android.apps.photos": "41b89653daddeacfcc6a70aad0d7fc2a",
+      "shared": "5869bb8ec38ce4f5d973b9cc2be8bc50"
     }
   },
   "anddea/revanced-patches": {
@@ -255,8 +255,8 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.shervinkoushan.anyTracker": "2a2f1960a5de0a06ac0e5c63da022777",
-      "shared": "fc620ec73463a56f48d83a23b076777d"
+      "com.shervinkoushan.anyTracker": "e0b3c8cf9f049a8b44566693fcb3b548",
+      "shared": "0058c30688c2974e8f695777a8bfc653"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
