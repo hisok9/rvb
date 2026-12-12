@@ -1,6 +1,6 @@
 {
-  "version": "v21.35.448 (patches dev.10.mpp)",
-  "versionCode": 260445,
+  "version": "v21.35.448 (patches dev.11.mpp)",
+  "versionCode": 260448,
   "zipUrl": "https://github.com/hisok9/rvb/releases/download/beta/youtube-morphe-module-v21.35.448-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/hisok9/rvb/update/changelogs/260445.md"
+  "changelog": "https://raw.githubusercontent.com/hisok9/rvb/update/changelogs/260448.md"
 }
