@@ -175,9 +175,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.intsig.camscanner": "38e20fcd51cada347247b707749a4cbe",
-      "com.truecaller": "56e8219674a20022aab9031746527013",
-      "shared": "7a416f0f7145260aaf7a1dcd953894bc"
+      "com.intsig.camscanner": "779c9a29050275c0b1f526dddba933b9",
+      "com.truecaller": "3a0bf5dc53889a8cd2cfb39cc187eee7",
+      "shared": "ea538685fe3f653a7ee097afd1ad57dd"
     },
     "stable": {
       "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
@@ -255,8 +255,8 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.shervinkoushan.anyTracker": "e0b3c8cf9f049a8b44566693fcb3b548",
-      "shared": "0058c30688c2974e8f695777a8bfc653"
+      "com.shervinkoushan.anyTracker": "918f3a651f246210f2a7e3d92146f4d4",
+      "shared": "f0ae369e55521272e1eb628f26d6d678"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
