@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-13T19:39:10Z"
+    "publishedAt": "2026-12-14T14:08:22Z"
   },
   "files": {
     "camscanner-hoodles-v7.20.0.2606230000-arm-v7a.apk": {
@@ -4648,10 +4648,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -4676,6 +4676,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -4688,10 +4689,12 @@
         "Disable layout updates",
         "Disable player popup panels",
         "Disable playlist autoplay",
+        "Disable post history",
         "Disable rolling number animations",
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Disable video codecs",
+        "Discord Rich Presence",
         "Double tap to seek",
         "Download post images",
         "Downloads",
@@ -4707,6 +4710,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "GmsCore support",
         "Hide Shorts components",
         "Hide ads",
@@ -4744,6 +4748,7 @@
         "Playback in feeds",
         "Playback speed",
         "Playlist button",
+        "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
         "PoToken provider",
@@ -4760,10 +4765,12 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
         "Skip silence",
+        "Sleep timer button",
         "Snackbar",
         "SponsorBlock",
         "Spoof app version",
@@ -4774,6 +4781,7 @@
         "Translate live chat",
         "Translate posts",
         "Ungroup notifications",
+        "Video bookmarks",
         "Video delay",
         "Video effects",
         "Video quality",
@@ -4785,8 +4793,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -4801,10 +4809,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -4829,6 +4837,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -4841,10 +4850,12 @@
         "Disable layout updates",
         "Disable player popup panels",
         "Disable playlist autoplay",
+        "Disable post history",
         "Disable rolling number animations",
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Disable video codecs",
+        "Discord Rich Presence",
         "Double tap to seek",
         "Download post images",
         "Downloads",
@@ -4860,6 +4871,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "Hide Shorts components",
         "Hide ads",
         "Hide autoplay preview",
@@ -4896,6 +4908,7 @@
         "Playback in feeds",
         "Playback speed",
         "Playlist button",
+        "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
         "PoToken provider",
@@ -4912,10 +4925,12 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
         "Skip silence",
+        "Sleep timer button",
         "Snackbar",
         "SponsorBlock",
         "Spoof app version",
@@ -4926,6 +4941,7 @@
         "Translate live chat",
         "Translate posts",
         "Ungroup notifications",
+        "Video bookmarks",
         "Video delay",
         "Video effects",
         "Video quality",
@@ -4937,8 +4953,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -4953,10 +4969,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -4981,6 +4997,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -4993,10 +5010,12 @@
         "Disable layout updates",
         "Disable player popup panels",
         "Disable playlist autoplay",
+        "Disable post history",
         "Disable rolling number animations",
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Disable video codecs",
+        "Discord Rich Presence",
         "Double tap to seek",
         "Download post images",
         "Downloads",
@@ -5012,6 +5031,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "Hide Shorts components",
         "Hide ads",
         "Hide autoplay preview",
@@ -5048,6 +5068,7 @@
         "Playback in feeds",
         "Playback speed",
         "Playlist button",
+        "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
         "PoToken provider",
@@ -5064,10 +5085,12 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
         "Skip silence",
+        "Sleep timer button",
         "Snackbar",
         "SponsorBlock",
         "Spoof app version",
@@ -5078,6 +5101,7 @@
         "Translate live chat",
         "Translate posts",
         "Ungroup notifications",
+        "Video bookmarks",
         "Video delay",
         "Video effects",
         "Video quality",
@@ -5089,8 +5113,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -5105,10 +5129,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -5133,6 +5157,7 @@
         "Copy video link",
         "Custom font",
         "Custom player overlay opacity",
+        "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
         "Disable QUIC protocol",
@@ -5145,10 +5170,12 @@
         "Disable layout updates",
         "Disable player popup panels",
         "Disable playlist autoplay",
+        "Disable post history",
         "Disable rolling number animations",
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Disable video codecs",
+        "Discord Rich Presence",
         "Double tap to seek",
         "Download post images",
         "Downloads",
@@ -5164,6 +5191,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "GmsCore support",
         "Hide Shorts components",
         "Hide ads",
@@ -5201,6 +5229,7 @@
         "Playback in feeds",
         "Playback speed",
         "Playlist button",
+        "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
         "PoToken provider",
@@ -5217,10 +5246,12 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
         "Skip silence",
+        "Sleep timer button",
         "Snackbar",
         "SponsorBlock",
         "Spoof app version",
@@ -5231,6 +5262,7 @@
         "Translate live chat",
         "Translate posts",
         "Ungroup notifications",
+        "Video bookmarks",
         "Video delay",
         "Video effects",
         "Video quality",
@@ -5242,8 +5274,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -5258,17 +5290,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
+        "Casting",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -5293,6 +5326,7 @@
         "Force portrait orientation",
         "Glass menus",
         "GmsCore support",
+        "Gradient effects",
         "Hide ads",
         "Hide flyout menu components",
         "Hide layout components",
@@ -5318,9 +5352,11 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
+        "Shuffle only unplayed album tracks",
         "Skip silence",
-        "Sonos Cast",
+        "Smart downloads",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -5329,8 +5365,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -5345,17 +5381,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
+        "Casting",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -5379,6 +5416,7 @@
         "Force original audio",
         "Force portrait orientation",
         "Glass menus",
+        "Gradient effects",
         "Hide ads",
         "Hide flyout menu components",
         "Hide layout components",
@@ -5404,9 +5442,11 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
+        "Shuffle only unplayed album tracks",
         "Skip silence",
-        "Sonos Cast",
+        "Smart downloads",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -5415,8 +5455,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -5431,17 +5471,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
+        "Casting",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -5465,6 +5506,7 @@
         "Force original audio",
         "Force portrait orientation",
         "Glass menus",
+        "Gradient effects",
         "Hide ads",
         "Hide flyout menu components",
         "Hide layout components",
@@ -5490,9 +5532,11 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
+        "Shuffle only unplayed album tracks",
         "Skip silence",
-        "Sonos Cast",
+        "Smart downloads",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -5501,8 +5545,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -5517,17 +5561,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
+        "MorpheApp/patches-2.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
       ],
       "appliedPatches": [
         "A-B loop",
         "Android Auto",
         "Android Auto third-party apps",
+        "Animated artwork",
         "App refresh rate",
-        "Apple Music animated artwork",
+        "Casting",
         "Change header",
         "Change miniplayer color",
         "Change start page",
@@ -5552,6 +5597,7 @@
         "Force portrait orientation",
         "Glass menus",
         "GmsCore support",
+        "Gradient effects",
         "Hide ads",
         "Hide flyout menu components",
         "Hide layout components",
@@ -5577,9 +5623,11 @@
         "Return YouTube Dislike",
         "Sanitize sharing links",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
+        "Shuffle only unplayed album tracks",
         "Skip silence",
-        "Sonos Cast",
+        "Smart downloads",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -5588,8 +5636,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-04T17:04:54Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-14T14:07:51Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
