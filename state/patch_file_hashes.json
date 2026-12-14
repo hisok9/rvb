@@ -336,14 +336,14 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "f3cd72f25c76f4ab6516b5bbc6f34fa2",
-      "com.google.android.youtube": "30f767188e320430dd3f8a0624bf469b",
-      "shared": "442ecc85fc637787b1c4fe5f61e3d6ba"
+      "com.google.android.apps.youtube.music": "6e487f29c426caecfecb7b0d0e1eff52",
+      "com.google.android.youtube": "fc52bb7cf1f3f39d90b4b486f9b36f0a",
+      "shared": "9495912ea39121dc153a9e7e21c7174d"
     },
     "stable": {
-      "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
-      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
-      "shared": "62c3208c5c00e15c74714d1564e62458"
+      "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",
+      "com.google.android.youtube": "1f5c0104b72c7e046d0a40e126ac8837",
+      "shared": "a7c6464cd84384c7c30982bc97851bf0"
     }
   },
   "mvaishak/letterboxd-morphe-patches": {
