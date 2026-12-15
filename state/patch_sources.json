@@ -108,13 +108,13 @@
     "stable_date": "2026-10-22T16:40:51Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.4.0-dev.11",
-    "beta_date": "2026-12-14T01:29:00Z",
+    "beta": "v3.4.0-dev.12",
+    "beta_date": "2026-12-15T02:12:28Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
-    "stable": "v3.3.0",
-    "stable_date": "2026-12-04T13:35:55Z"
+    "stable": "v3.4.0",
+    "stable_date": "2026-12-15T02:39:07Z"
   },
   "heyymichii/michii-patches": {
     "beta": "v1.2.0-dev.3",
@@ -140,8 +140,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.104.0",
-    "stable_date": "2026-12-13T13:28:13Z"
+    "stable": "v1.105.0",
+    "stable_date": "2026-12-15T00:06:56Z"
   },
   "instafel/pc-rel": {
     "beta": "",
