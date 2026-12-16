@@ -419,8 +419,7 @@
   "rushiranpise/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.photos": "5e8e110864c04c249da8f5156883b096",
-      "com.intsig.camscanner": "6ac75afbf1de27296d8af399e7a98e98",
+      "com.google.android.apps.photos": "28dc7f4e0c781be4a41b8d4b96c1c227",
       "shared": "3feee68e9fca7acb1461160dc0edc12a"
     }
   },
