@@ -99,8 +99,8 @@
     "stable_date": "2026-12-06T15:00:52Z"
   },
   "dh6k/morphe-patches": {
-    "beta": "v1.10.0-dev.4",
-    "beta_date": "2026-11-11T05:58:25Z",
+    "beta": "v1.10.0-dev.5",
+    "beta_date": "2026-12-16T13:03:40Z",
     "blocked": false,
     "host": "github",
     "repo": "dh6k/morphe-patches",
