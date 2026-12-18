@@ -96,6 +96,10 @@
     "truecaller-heval99-v26.48.7-arm64-v8a": "ba7af149721efbb95d6711875fcf9a53",
     "instagram-hushgram-v459.0.0.47.68-arm64-v8a": "7ff507879f49021dc183270a0b7610eb",
     "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a": "a1c925e6f60fdd1a36122abace63b521",
-    "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a": "1d2ce8f35af6c68f66b8853c89431965"
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a": "1d2ce8f35af6c68f66b8853c89431965",
+    "brave-browser-dh6k-nightly-v1.103.50-arm64-v8a": "90a613d2c5e15294657a7cdd25404387",
+    "brave-browser-dh6k-nightly-v1.103.50-arm-v7a": "90a613d2c5e15294657a7cdd25404387",
+    "brave-browser-dh6k-beta-v1.102.71-arm-v7a": "b8587982290a2cf3850b4f9abe3c319e",
+    "brave-browser-dh6k-beta-v1.102.71-arm64-v8a": "b8587982290a2cf3850b4f9abe3c319e"
   }
 }
