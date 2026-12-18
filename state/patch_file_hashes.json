@@ -175,9 +175,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.intsig.camscanner": "60d93332506c355b10d9a3676090bd3c",
-      "com.truecaller": "c74828a7cea97a2f4592435700283617",
-      "shared": "b7798c37e3416312e987b3696e696d54"
+      "com.intsig.camscanner": "af42543f6a66bdbb6cdfdba30be84dc2",
+      "com.truecaller": "a09f38e1d00148516f7bd5dcdc645547",
+      "shared": "765357715859ee2625c91baaa5ca58c2"
     },
     "stable": {
       "com.intsig.camscanner": "83d17bfe74e37aa67dc4e8cbe0adf436",
@@ -337,9 +337,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "c0b9ac8104b5df3972a0cae6c07f1463",
-      "com.google.android.youtube": "8cf8b94adecef38cc5cabd438ecd28d2",
-      "shared": "88dcc3be0f5c404172eb88f796e4037c"
+      "com.google.android.apps.youtube.music": "2d8827a27d611410e8c53f6bd98ca2a0",
+      "com.google.android.youtube": "483b0db9f1af6532ca5f85dcfc04f1a0",
+      "shared": "e7b6d7c7be8d4ac89cfb93f671634dbd"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",
