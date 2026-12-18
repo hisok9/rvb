@@ -1,6 +1,6 @@
 {
-  "version": "v26.49.9 (patches dev.9.mpp)",
-  "versionCode": 260475,
+  "version": "v26.49.9 (patches dev.10.mpp)",
+  "versionCode": 260477,
   "zipUrl": "https://github.com/hisok9/rvb/releases/download/beta/truecaller-heval99-module-v26.49.9-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/hisok9/rvb/update/changelogs/260475.md"
+  "changelog": "https://raw.githubusercontent.com/hisok9/rvb/update/changelogs/260477.md"
 }
