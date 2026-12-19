@@ -19,6 +19,13 @@ uptodown-dlurl = "https://sofascore.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/sofascore/soccer-scores-and-sports-livescore-sofascore"
 apkpure-dlurl = "https://apkpure.com/sofascore-sports-live-scores/com.sofascore.results"
 
-
-
-
+[CamScanner-heval99]
+enabled = true
+pkg-name = "com.intsig.camscanner"
+app-name = "CamScanner"
+brand = "heval99"
+patches-source = "heval99/Heval-Morphe-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator"
+uptodown-dlurl = "https://camscanner-pdf-creator.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner"
+apkcombo-dlurl = "https://apkcombo.com/camscanner/com.intsig.camscanner"

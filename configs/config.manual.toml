@@ -1,32 +1,9 @@
-# ---- photos.toml ----
-
-[GooglePhotos-AkashSriram]
+[Discord-Neptune]
 enabled = true
-pkg-name = "com.google.android.apps.photos"
-app-name = "Google Photos"
-brand = "AkashSriram"
-build-mode = "both"
-patches-source = "Akash-Sriram/morphe-google-photos"
-# v1.18.0 flipped 'GmsCore support' to default-OFF, and it is the only patch in
-# this source that rewrites the manifest package to app.morphe.android.apps.photos.
-# Left unnamed, the apk build keeps com.google.android.apps.photos and so cannot be
-# installed beside stock Photos on an unrooted phone. Naming it here forces the
-# rename back on for apk builds; module builds are unaffected because utils.sh
-# strips -e and forces -d per build mode. 'Official package name' stays default-OFF,
-# so nothing can flip the package back the other way.
-included-patches = "'GmsCore support'"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos"
-uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
-
-# ---- camscanner-heval.toml ----
-
-[CamScanner-heval]
-enabled = true
-pkg-name = "com.intsig.camscanner"
-app-name = "CamScanner"
-patches-source = "heval99/Heval-Morphe-Patches"
-version = "7.29.6.2611250000"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator"
-uptodown-dlurl = "https://camscanner-pdf-creator.en.uptodown.com/android"
-apkpure-dlurl = "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner"
-apkcombo-dlurl = "https://apkcombo.com/camscanner/com.intsig.camscanner"
+pkg-name = "com.discord"
+app-name = "Discord"
+brand = "Neptune"
+patches-source = "skmedix/Neptune-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers"
+uptodown-dlurl = "https://discord-chat-for-gamers.en.uptodown.com/android"
+apkcombo-dlurl = "https://apkcombo.com/discord/com.discord"
