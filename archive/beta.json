@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-19T05:13:11Z"
+    "publishedAt": "2026-12-19T14:21:40Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -1611,10 +1611,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1666,6 +1666,7 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
+        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -1760,8 +1761,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -1776,10 +1777,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1831,6 +1832,7 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
+        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -1924,8 +1926,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -1940,10 +1942,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1995,6 +1997,7 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
+        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -2088,8 +2091,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2104,10 +2107,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2159,6 +2162,7 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
+        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -2253,8 +2257,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2269,10 +2273,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2333,6 +2337,7 @@
         "Remove viewer discretion dialog",
         "Return YouTube Dislike",
         "Sanitize sharing links",
+        "Save start time",
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
@@ -2349,8 +2354,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2365,10 +2370,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2428,6 +2433,7 @@
         "Remove viewer discretion dialog",
         "Return YouTube Dislike",
         "Sanitize sharing links",
+        "Save start time",
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
@@ -2444,8 +2450,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2460,10 +2466,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2523,6 +2529,7 @@
         "Remove viewer discretion dialog",
         "Return YouTube Dislike",
         "Sanitize sharing links",
+        "Save start time",
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
@@ -2539,8 +2546,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -2555,10 +2562,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.6.mpp"
+        "MorpheApp/patches-2.7.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2619,6 +2626,7 @@
         "Remove viewer discretion dialog",
         "Return YouTube Dislike",
         "Sanitize sharing links",
+        "Save start time",
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
@@ -2635,8 +2643,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-18T10:58:49Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
@@ -3261,10 +3269,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.2.mpp"
+        "heval99/patches-3.6.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3313,8 +3321,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260480",
-      "publishedAt": "2026-12-19T05:12:51Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3329,10 +3337,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.2.mpp"
+        "heval99/patches-3.6.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3381,8 +3389,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260480",
-      "publishedAt": "2026-12-19T05:12:51Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -3397,10 +3405,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.2.mpp"
+        "heval99/patches-3.6.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3448,8 +3456,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260480",
-      "publishedAt": "2026-12-19T05:12:51Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -3464,10 +3472,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.2.mpp"
+        "heval99/patches-3.6.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3515,8 +3523,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260480",
-      "publishedAt": "2026-12-19T05:12:51Z"
+      "originBuild": "260483",
+      "publishedAt": "2026-12-19T14:21:18Z"
     }
   }
 }
