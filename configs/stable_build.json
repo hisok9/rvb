@@ -36,7 +36,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/brave-nightly/com.brave.browser_nightly"
   },
   "Bettercord": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.discord",
     "app-name": "Discord",
     "brand": "Bettercord",
@@ -47,7 +47,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
   "Discord-Neptune": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.discord",
     "app-name": "Discord",
     "brand": "Neptune",
@@ -57,7 +57,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
   "CamScanner-heval99": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.intsig.camscanner",
     "app-name": "CamScanner",
     "brand": "heval99",
@@ -81,7 +81,7 @@
   "AnyTracker-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.shervinkoushan.anyTracker",
     "app-name": "AnyTracker",
     "version": "7.5.6",
