@@ -175,9 +175,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.intsig.camscanner": "b592783f41aec7cda9e902687ff8f2e9",
-      "com.truecaller": "b8d21f974fe34a92b0c275471b775658",
-      "shared": "d944e5afdc4fa7f765d29095caf68351"
+      "com.truecaller": "ebff8cf5bf2cebdb8d90d780261ed2e7",
+      "shared": "d7fab81c420c72299f1ca0450afa7c85"
     },
     "stable": {
       "com.intsig.camscanner": "b592783f41aec7cda9e902687ff8f2e9",
@@ -309,6 +308,13 @@
       "shared": "d951daa79b374c4a5554ac8cee2acbeb"
     }
   },
+  "kevz-ozz/bettercord-patches": {
+    "beta": {},
+    "stable": {
+      "com.discord": "9ebeaeb0635780882f27a647056a8a45",
+      "shared": "b8270cf596efa855013df75a0e82c601"
+    }
+  },
   "kiraio-moe/lain-patches": {
     "beta": {},
     "stable": {}
@@ -337,9 +343,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "2d8827a27d611410e8c53f6bd98ca2a0",
-      "com.google.android.youtube": "483b0db9f1af6532ca5f85dcfc04f1a0",
-      "shared": "e7b6d7c7be8d4ac89cfb93f671634dbd"
+      "com.google.android.apps.youtube.music": "fc9d243f13be9693209ea7bc91544ab2",
+      "com.google.android.youtube": "cf0ba4ea9770315054ff42f005a84036",
+      "shared": "d4324a8a81ec919f756ae9befb53e7ab"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",
@@ -435,6 +441,13 @@
     "stable": {
       "ch.protonmail.android": "a87e331fcae370eae4e7736d304f8d59",
       "shared": "1973a8bff34f351dcd6ed13f665701ea"
+    }
+  },
+  "skmedix/neptune-patches": {
+    "beta": {},
+    "stable": {
+      "com.discord": "67531ebd9394d81b43d1b607640459d5",
+      "shared": "36c6055f81d2b3527a0cede1e473e93f"
     }
   },
   "sysadmindoc/hushfacebook": {

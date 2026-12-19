@@ -17,9 +17,18 @@
     "stable": "v2.0.0",
     "stable_date": "2026-03-23T06:50:11Z"
   },
+  "Kevz-ozz/Bettercord-Patches": {
+    "beta": "v0.0.14-beta.4",
+    "beta_date": "2026-12-19T16:12:08Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "Kevz-ozz/Bettercord-Patches",
+    "stable": "v0.0.13",
+    "stable_date": "2026-12-15T02:00:55Z"
+  },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.7.0-dev.6",
-    "beta_date": "2026-12-18T09:37:45Z",
+    "beta": "v2.7.0-dev.8",
+    "beta_date": "2026-12-19T16:01:03Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -52,15 +61,6 @@
     "repo": "SysAdminDoc/HushGram",
     "stable": "v0.0.26",
     "stable_date": "2026-12-15T11:57:34Z"
-  },
-  "VenusIsJaded/Venus-Patches": {
-    "beta": "",
-    "beta_date": "",
-    "blocked": false,
-    "host": "github",
-    "repo": "VenusIsJaded/Venus-Patches",
-    "stable": "v1.21.1",
-    "stable_date": "2026-11-03T09:15:56Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -108,8 +108,8 @@
     "stable_date": "2026-12-18T18:29:04Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.6.0-dev.2",
-    "beta_date": "2026-12-19T02:38:08Z",
+    "beta": "v3.6.0-dev.3",
+    "beta_date": "2026-12-19T13:13:22Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
@@ -135,8 +135,8 @@
     "stable_date": "2026-10-04T18:45:44Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.108.0-dev.5",
-    "beta_date": "2026-12-18T15:58:12Z",
+    "beta": "v1.108.0-dev.7",
+    "beta_date": "2026-12-19T15:57:26Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -178,5 +178,14 @@
     "repo": "rushiranpise/morphe-patches",
     "stable": "v1.24.0",
     "stable_date": "2026-12-16T17:57:20Z"
+  },
+  "skmedix/Neptune-Patches": {
+    "beta": "v1.22.2-dev.1",
+    "beta_date": "2026-12-17T20:51:08Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "skmedix/Neptune-Patches",
+    "stable": "v1.22.3",
+    "stable_date": "2026-12-17T21:28:10Z"
   }
 }

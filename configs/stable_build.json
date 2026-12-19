@@ -35,23 +35,33 @@
     "apkpure-dlurl": "https://apkpure.com/brave-nightly/com.brave.browser_nightly",
     "apkcombo-dlurl": "https://apkcombo.com/brave-nightly/com.brave.browser_nightly"
   },
-  "Discord-Venus": {
-    "enabled": false,
+  "Bettercord": {
+    "enabled": true,
     "pkg-name": "com.discord",
     "app-name": "Discord",
-    "brand": "Venus",
-    "patches-source": "VenusIsJaded/Venus-Patches",
+    "brand": "Bettercord",
+    "patches-source": "Kevz-ozz/Bettercord-Patches",
+    "included-patches": "'Complete Quests automatically' 'Animation speed & smoothness' 'Auto-mute new servers' 'Auto-mute / deafen on voice join' 'Bulk delete messages' 'Bring back Tenor GIFs' 'Bypass client slowmode lock' 'Calling & join vibration' 'Call connect & join vibration' 'Chat & channel exporter' 'Clean tracking links' 'Clean username display' 'Clone emojis and stickers' 'Confirm before calling' 'Confirm before joining servers' 'Confirm before reacting' 'Confirm before sending stickers' 'Confirm leaving group DMs' 'Copy bot & webhook embeds' 'Copy code blocks' 'Copy profile bios' 'Custom themes' 'Custom wallpapers' 'Detailed message reactors' 'Disable analytics' 'Disable crash reporting' 'Disable install attribution' 'Disable telemetry and touch logging' 'Disable advertising identifiers' 'Discord Achievements' 'Discord timestamp builder' 'Download voice messages' 'Edit messages on this phone' 'Enhanced Developer Mode' 'Escape the message bar' 'Fake deafen' 'Favourite any image or video' 'Fix link previews' 'Force mobile notifications' 'Freeze animated stickers' 'Full typing usernames' 'Full-screen chat in landscape' 'Hide Nitro and Shop upsells' 'Hide system messages' 'Hide typing indicator' 'HypeSquad house' 'Icon packs' 'Invite link inspector' 'Jump to first message' 'Keep Bluetooth audio clear in calls' 'Keep deleted messages' 'Keep media playing' 'Keep screen awake in calls' 'Leave group DMs silently' 'Listen along' 'Live character counter' 'Live voice call timer' 'Local friend nicknames' 'Local keyword highlights' 'Local message bookmarks' 'Material You colors' 'Message highlights' 'Message reminders' 'Mutual group DMs' 'Open Spotify links in app' 'Pause invites' 'Performance & Speed Booster' 'Permissions viewer' 'Personal note badges' 'Pin DMs to top' 'Pinned favorite channels' 'Quote & forward anywhere' 'Recent channels & DMs switcher' 'Reduce chat animations' 'Remove anything' 'Reply without pinging' 'Reveal masked links' 'Role info and member viewer' 'Save avatars and server icons' 'Save emojis & stickers' 'Scheduled quiet hours' 'Selective copy and quote' 'Send audio as voice messages' 'Send long messages' 'Send silent messages' 'Server info' 'Server member & online count' 'Share message as quote' 'Show device indicators' 'Show file sizes when attaching' 'Show hidden channels' 'Show me your name' 'Show owner and mod tags' 'Show timeout duration' 'Skip block/ignore confirmation' 'Skip delete confirmation' 'Skip pin confirmation' 'Skip server onboarding' 'Spoiler & spam word filter' 'Startup & memory profiler' 'Tap mentions to open profiles' 'Translate messages' 'Translate outgoing messages' 'Unfriend & request guard' 'Swap emojis and stickers' 'Swap profile info & connections' 'Swap profile bios' 'Swap profile connections' 'Swap profile info' 'Swap profile badges' 'Swap profile notes' 'Swap profile notes and badges' 'Swap profile notes badges and badges' 'Swap profile notes badges badges' 'Swap profile notes badges badges badges' 'Swap profile notes badges badges badges badges' 'Swap profile notes badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Swap profile notes badges badges badges badges badges badges badges badges badges badges badges badges badges badges' 'Voice call sleep timer' 'Voice channel join & leave alerts' 'Voice channel options' 'Voice channel status editor' 'Voice volume boost (up to 400%)' 'Unlock 1080p/60fps streaming' 'Unlock Discord experiments' 'Unlock Nitro themes' 'Unlock app icons' 'Unlock soundboard sounds' 'Unread & mentions inbox' 'Use your phone's emojis' 'Use your phone's font' 'User activity notifications' 'User and server reviews' 'User local timezones' 'View raw data' 'Voice call sleep timer' 'Voice channel join & leave alerts' 'Voice channel options' 'Voice channel status editor' 'Voice volume boost (up to 400%)'",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers",
     "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
     "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
-  "CamScanner-heval": {
-    "patches-source": "heval99/Heval-Morphe-Patches",
-    "brand": "heval99",
+  "Discord-Neptune": {
+    "enabled": true,
+    "pkg-name": "com.discord",
+    "app-name": "Discord",
+    "brand": "Neptune",
+    "patches-source": "skmedix/Neptune-Patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers",
+    "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
+  },
+  "CamScanner-heval99": {
     "enabled": true,
     "pkg-name": "com.intsig.camscanner",
     "app-name": "CamScanner",
-    "version": "7.29.6.2611250000",
+    "brand": "heval99",
+    "patches-source": "heval99/Heval-Morphe-Patches",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator",
     "uptodown-dlurl": "https://camscanner-pdf-creator.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.camscanner",
@@ -265,7 +275,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
