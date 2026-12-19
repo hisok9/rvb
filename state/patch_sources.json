@@ -90,8 +90,8 @@
     "stable_date": "2026-10-25T06:39:44Z"
   },
   "crimera/piko": {
-    "beta": "v3.13.0-dev.2",
-    "beta_date": "2026-12-13T22:23:27Z",
+    "beta": "v3.13.0-dev.3",
+    "beta_date": "2026-12-19T21:53:07Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
@@ -108,8 +108,8 @@
     "stable_date": "2026-12-18T18:29:04Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.6.0-dev.3",
-    "beta_date": "2026-12-19T13:13:22Z",
+    "beta": "v3.6.0-dev.5",
+    "beta_date": "2026-12-19T22:37:31Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
