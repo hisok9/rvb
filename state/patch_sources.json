@@ -108,8 +108,8 @@
     "stable_date": "2026-12-18T18:29:04Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.5.0-dev.10",
-    "beta_date": "2026-12-18T19:35:37Z",
+    "beta": "v3.6.0-dev.2",
+    "beta_date": "2026-12-19T02:38:08Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
