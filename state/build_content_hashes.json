@@ -102,6 +102,8 @@
     "brave-browser-dh6k-beta-v1.102.71-arm-v7a": "b8587982290a2cf3850b4f9abe3c319e",
     "brave-browser-dh6k-beta-v1.102.71-arm64-v8a": "b8587982290a2cf3850b4f9abe3c319e",
     "truecaller-heval99-v26.49.9-arm64-v8a": "485e38710972d811536398e5e265a1ca",
-    "truecaller-heval99-v26.49.9-arm-v7a": "8e29e20835adf93dcda56b899974170e"
+    "truecaller-heval99-v26.49.9-arm-v7a": "8e29e20835adf93dcda56b899974170e",
+    "discord-neptune-v358.15-Stable-arm64-v8a": "1cd6f40a273248ac654c09d04d79734c",
+    "discord-neptune-v358.15-Stable-arm-v7a": "afca0cbdd0d2a9d5a19b17b5aef933be"
   }
 }
