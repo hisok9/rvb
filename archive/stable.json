@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-19T20:06:57Z"
+    "publishedAt": "2026-12-20T14:47:56Z"
   },
   "files": {
     "camscanner-hoodles-v7.20.0.2606230000-arm-v7a.apk": {
@@ -5817,10 +5817,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5857,7 +5857,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -5868,8 +5871,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260479",
-      "publishedAt": "2026-12-18T23:48:22Z"
+      "originBuild": "260492",
+      "publishedAt": "2026-12-20T14:47:38Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -5884,10 +5887,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5924,7 +5927,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -5935,8 +5941,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260479",
-      "publishedAt": "2026-12-18T23:48:22Z"
+      "originBuild": "260492",
+      "publishedAt": "2026-12-20T14:47:38Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -5951,10 +5957,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5992,7 +5998,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -6003,8 +6012,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260479",
-      "publishedAt": "2026-12-18T23:48:22Z"
+      "originBuild": "260492",
+      "publishedAt": "2026-12-20T14:47:38Z"
     },
     "truecaller-heval99-v26.49.9-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -6019,10 +6028,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -6060,7 +6069,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -6071,8 +6083,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260479",
-      "publishedAt": "2026-12-18T23:48:22Z"
+      "originBuild": "260492",
+      "publishedAt": "2026-12-20T14:47:38Z"
     },
     "discord-bettercord-v357.17-Stable-arm-v7a.apk": {
       "name": "discord-bettercord",
