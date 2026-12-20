@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-20T05:02:34Z"
+    "publishedAt": "2026-12-20T10:39:12Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -3269,10 +3269,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3310,6 +3310,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -3321,8 +3322,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260489",
-      "publishedAt": "2026-12-20T05:02:14Z"
+      "originBuild": "260490",
+      "publishedAt": "2026-12-20T10:38:51Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3337,10 +3338,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3378,6 +3379,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -3389,8 +3391,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260489",
-      "publishedAt": "2026-12-20T05:02:14Z"
+      "originBuild": "260490",
+      "publishedAt": "2026-12-20T10:38:51Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -3405,10 +3407,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3445,6 +3447,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -3456,8 +3459,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260489",
-      "publishedAt": "2026-12-20T05:02:14Z"
+      "originBuild": "260490",
+      "publishedAt": "2026-12-20T10:38:51Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -3472,10 +3475,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3512,6 +3515,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -3523,8 +3527,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260489",
-      "publishedAt": "2026-12-20T05:02:14Z"
+      "originBuild": "260490",
+      "publishedAt": "2026-12-20T10:38:51Z"
     }
   }
 }
