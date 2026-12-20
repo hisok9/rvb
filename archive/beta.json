@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-20T14:41:43Z"
+    "publishedAt": "2026-12-20T17:47:49Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -2273,10 +2273,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2354,8 +2354,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2370,10 +2370,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2450,8 +2450,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2466,10 +2466,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2546,8 +2546,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -2562,10 +2562,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2643,8 +2643,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
@@ -3269,10 +3269,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.7.mpp"
+        "heval99/patches-3.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3310,8 +3310,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
         "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -3322,8 +3324,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260490",
-      "publishedAt": "2026-12-20T10:38:51Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3338,10 +3340,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.7.mpp"
+        "heval99/patches-3.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3379,8 +3381,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
         "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -3391,8 +3395,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260490",
-      "publishedAt": "2026-12-20T10:38:51Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -3407,10 +3411,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.7.mpp"
+        "heval99/patches-3.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3447,8 +3451,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
         "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -3459,8 +3465,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260490",
-      "publishedAt": "2026-12-20T10:38:51Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -3475,10 +3481,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.7.mpp"
+        "heval99/patches-3.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3515,8 +3521,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
         "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -3527,8 +3535,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260490",
-      "publishedAt": "2026-12-20T10:38:51Z"
+      "originBuild": "260493",
+      "publishedAt": "2026-12-20T17:47:26Z"
     }
   }
 }
