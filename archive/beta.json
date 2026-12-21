@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-20T20:27:20Z"
+    "publishedAt": "2026-12-21T18:09:59Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -1611,10 +1611,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1761,8 +1761,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -1777,10 +1777,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1926,8 +1926,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -1942,10 +1942,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2091,8 +2091,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2107,10 +2107,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.9.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2257,8 +2257,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260491",
-      "publishedAt": "2026-12-20T14:41:19Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2273,10 +2273,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.10.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2309,6 +2309,7 @@
         "Enable swipe to dismiss miniplayer",
         "Force original audio",
         "Force portrait orientation",
+        "Gemini support for Android Auto",
         "Glass menus",
         "GmsCore support",
         "Gradient effects",
@@ -2354,8 +2355,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260493",
-      "publishedAt": "2026-12-20T17:47:26Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2370,10 +2371,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.10.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2406,6 +2407,7 @@
         "Enable swipe to dismiss miniplayer",
         "Force original audio",
         "Force portrait orientation",
+        "Gemini support for Android Auto",
         "Glass menus",
         "Gradient effects",
         "Hide ads",
@@ -2450,8 +2452,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260493",
-      "publishedAt": "2026-12-20T17:47:26Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2466,10 +2468,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.10.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2502,6 +2504,7 @@
         "Enable swipe to dismiss miniplayer",
         "Force original audio",
         "Force portrait orientation",
+        "Gemini support for Android Auto",
         "Glass menus",
         "Gradient effects",
         "Hide ads",
@@ -2546,8 +2549,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260493",
-      "publishedAt": "2026-12-20T17:47:26Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -2562,10 +2565,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.10.mpp"
+        "MorpheApp/patches-2.7.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2598,6 +2601,7 @@
         "Enable swipe to dismiss miniplayer",
         "Force original audio",
         "Force portrait orientation",
+        "Gemini support for Android Auto",
         "Glass menus",
         "GmsCore support",
         "Gradient effects",
@@ -2643,8 +2647,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260493",
-      "publishedAt": "2026-12-20T17:47:26Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
@@ -3269,10 +3273,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.2.mpp"
+        "heval99/patches-3.7.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3324,8 +3328,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260494",
-      "publishedAt": "2026-12-20T20:26:58Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3340,10 +3344,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.2.mpp"
+        "heval99/patches-3.7.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3395,8 +3399,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260494",
-      "publishedAt": "2026-12-20T20:26:58Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -3411,10 +3415,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.2.mpp"
+        "heval99/patches-3.7.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3465,8 +3469,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260494",
-      "publishedAt": "2026-12-20T20:26:58Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -3481,10 +3485,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.2.mpp"
+        "heval99/patches-3.7.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.2"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.3"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3535,8 +3539,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260494",
-      "publishedAt": "2026-12-20T20:26:58Z"
+      "originBuild": "260496",
+      "publishedAt": "2026-12-21T18:09:00Z"
     }
   }
 }
