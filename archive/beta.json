@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-22T19:59:53Z"
+    "publishedAt": "2026-12-22T21:51:05Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -3265,10 +3265,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.4.mpp"
+        "heval99/patches-4.0.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3320,8 +3320,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260498",
-      "publishedAt": "2026-12-22T02:17:42Z"
+      "originBuild": "260504",
+      "publishedAt": "2026-12-22T21:50:46Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3336,10 +3336,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.4.mpp"
+        "heval99/patches-4.0.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3391,8 +3391,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260498",
-      "publishedAt": "2026-12-22T02:17:42Z"
+      "originBuild": "260504",
+      "publishedAt": "2026-12-22T21:50:46Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -3407,10 +3407,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.4.mpp"
+        "heval99/patches-4.0.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3461,8 +3461,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260498",
-      "publishedAt": "2026-12-22T02:17:42Z"
+      "originBuild": "260504",
+      "publishedAt": "2026-12-22T21:50:46Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -3477,10 +3477,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.7.0-dev.4.mpp"
+        "heval99/patches-4.0.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.7.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.1"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -3531,8 +3531,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260498",
-      "publishedAt": "2026-12-22T02:17:42Z"
+      "originBuild": "260504",
+      "publishedAt": "2026-12-22T21:50:46Z"
     }
   }
 }
