@@ -103,8 +103,8 @@
   },
   "crimera/piko": {
     "beta": {
-      "com.instagram.android": "8c4a15f2f74dcf99ed7ad149157210cb",
-      "shared": "8623b6edac2edd15d6b9ef6e6f10b733"
+      "com.instagram.android": "d98d8bcbd603626654ac1fb601b02a5e",
+      "shared": "9f90b3ad2fba5fdd990795c89548a2ae"
     },
     "stable": {
       "com.instagram.android": "ccb19d971da0e3be6213da3eb2d8c0de",
@@ -343,9 +343,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "e316d7b82bc54a8e913990e683dc0e26",
-      "com.google.android.youtube": "57217d767f8378782a26ae6ccb536a79",
-      "shared": "46b86e9c332da054e5614d0ca79c979e"
+      "com.google.android.apps.youtube.music": "f54fd60d58f2cd5bcf02b8306ebf028c",
+      "com.google.android.youtube": "719677f8628e7d084a6f969b74c42113",
+      "shared": "3dd5f13eed0488605b4d5aa576185569"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "0e620e2c9011c52cbcd0d70424d06749",
@@ -418,7 +418,7 @@
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     },
     "stable": {
-      "com.google.android.apps.photos": "c474bde9d57c2236e05e7a93221c6ea3",
+      "com.google.android.apps.photos": "a081ae91caa14eacbf20c4e6ab029f27",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     }
   },

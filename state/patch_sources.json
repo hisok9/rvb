@@ -27,8 +27,8 @@
     "stable_date": "2026-12-15T02:00:55Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.7.0-dev.15",
-    "beta_date": "2026-12-22T08:24:10Z",
+    "beta": "v2.8.0-dev.1",
+    "beta_date": "2026-12-22T16:42:09Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -50,8 +50,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RookieEnough/De-Vanced",
-    "stable": "v1.6.6",
-    "stable_date": "2026-11-29T15:40:09Z"
+    "stable": "v1.6.7",
+    "stable_date": "2026-12-22T16:49:14Z"
   },
   "SysAdminDoc/HushGram": {
     "beta": "",
@@ -90,8 +90,8 @@
     "stable_date": "2026-10-25T06:39:44Z"
   },
   "crimera/piko": {
-    "beta": "v3.13.0-dev.3",
-    "beta_date": "2026-12-19T21:53:07Z",
+    "beta": "v3.13.0-dev.4",
+    "beta_date": "2026-12-22T17:59:03Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
@@ -135,8 +135,8 @@
     "stable_date": "2026-10-04T18:45:44Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.110.0-dev.5",
-    "beta_date": "2026-12-22T12:50:37Z",
+    "beta": "v1.110.0-dev.6",
+    "beta_date": "2026-12-22T19:00:32Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -180,8 +180,8 @@
     "stable_date": "2026-12-16T17:57:20Z"
   },
   "skmedix/Neptune-Patches": {
-    "beta": "v1.22.4-dev.1",
-    "beta_date": "2026-12-19T19:21:37Z",
+    "beta": "v1.22.4-dev.2",
+    "beta_date": "2026-12-22T17:25:40Z",
     "blocked": false,
     "host": "github",
     "repo": "skmedix/Neptune-Patches",
