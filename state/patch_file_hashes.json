@@ -63,7 +63,7 @@
   "bearinmindcat/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.maps": "19796106c45a826ea2e6b1937cdb314e",
+      "com.google.android.apps.maps": "bd9607cee71cda372403a2918ec99dd6",
       "shared": "9cb52e51214a14f78120cd24098fe63b"
     }
   },
