@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-22T06:53:05Z"
+    "publishedAt": "2026-12-22T19:59:53Z"
   },
   "files": {
     "truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
@@ -1611,10 +1611,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1666,7 +1666,6 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
-        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -1761,8 +1760,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
@@ -1777,10 +1776,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1832,7 +1831,6 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
-        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -1926,8 +1924,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-morphe-module-v21.35.448-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -1942,10 +1940,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1997,7 +1995,6 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
-        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -2091,8 +2088,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2107,10 +2104,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2162,7 +2159,6 @@
         "Feed card layout",
         "Feed video actions",
         "Feed view count",
-        "Force RenderNext",
         "Force animations",
         "Force fullscreen landscape",
         "Force original audio",
@@ -2257,8 +2253,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -2273,10 +2269,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2346,7 +2342,6 @@
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
-        "Smart loudness control",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -2355,8 +2350,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -2371,10 +2366,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2443,7 +2438,6 @@
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
-        "Smart loudness control",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -2452,8 +2446,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -2468,10 +2462,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2540,7 +2534,6 @@
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
-        "Smart loudness control",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -2549,8 +2542,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -2565,10 +2558,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.14.mpp"
+        "MorpheApp/patches-2.8.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2638,7 +2631,6 @@
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
-        "Smart loudness control",
         "SoundProof",
         "SponsorBlock",
         "Spoof app version",
@@ -2647,8 +2639,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260499",
-      "publishedAt": "2026-12-22T06:52:37Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "camscanner-heval99-v7.29.6.2611250000-arm64-v8a.apk": {
       "name": "camscanner-heval99",
@@ -2987,10 +2979,10 @@
       "subVariant": "Clone",
       "packageName": "com.instagram.android.piko",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.3.mpp"
+        "crimera/patches-3.13.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.3"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
       ],
       "appliedPatches": [
         "Add settings",
@@ -3011,6 +3003,7 @@
         "Disable discover people",
         "Disable double tap like",
         "Disable explore",
+        "Disable feed auto-refresh",
         "Disable highlights",
         "Disable screenshot detection",
         "Disable stories",
@@ -3027,8 +3020,8 @@
         "Friendship status indicator",
         "Hidden chats",
         "Hide Reels comment bar",
-        "Hide Reels follow button",
         "Hide feed posts",
+        "Hide follow button",
         "Hide group creation button on sharesheet",
         "Hide hidden requests",
         "Hide like buttons",
@@ -3037,17 +3030,16 @@
         "Hide save buttons",
         "Hide share button",
         "Hide stories tray",
-        "Hide story follow button",
         "Hide suggested content",
         "Improve image viewing",
         "Inbox lock",
         "Limit feed to following profiles",
         "Loop story",
         "Make ephemeral media permanent",
-        "Mark as read after reply",
         "Mark chat as read manually",
-        "More options on post",
+        "More options",
         "More options on profile",
+        "Open Reels on Following",
         "Open links externally",
         "Pause Reels watch history",
         "Recommended flags",
@@ -3067,8 +3059,8 @@
         "Disable Play Store updates",
         "Clone"
       ],
-      "originBuild": "260488",
-      "publishedAt": "2026-12-19T23:11:50Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "instagram-piko-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-piko",
@@ -3083,10 +3075,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.3.mpp"
+        "crimera/patches-3.13.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.3"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
       ],
       "appliedPatches": [
         "Add settings",
@@ -3107,6 +3099,7 @@
         "Disable discover people",
         "Disable double tap like",
         "Disable explore",
+        "Disable feed auto-refresh",
         "Disable highlights",
         "Disable screenshot detection",
         "Disable stories",
@@ -3123,8 +3116,8 @@
         "Friendship status indicator",
         "Hidden chats",
         "Hide Reels comment bar",
-        "Hide Reels follow button",
         "Hide feed posts",
+        "Hide follow button",
         "Hide group creation button on sharesheet",
         "Hide hidden requests",
         "Hide like buttons",
@@ -3133,17 +3126,16 @@
         "Hide save buttons",
         "Hide share button",
         "Hide stories tray",
-        "Hide story follow button",
         "Hide suggested content",
         "Improve image viewing",
         "Inbox lock",
         "Limit feed to following profiles",
         "Loop story",
         "Make ephemeral media permanent",
-        "Mark as read after reply",
         "Mark chat as read manually",
-        "More options on post",
+        "More options",
         "More options on profile",
+        "Open Reels on Following",
         "Open links externally",
         "Pause Reels watch history",
         "Recommended flags",
@@ -3162,8 +3154,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260488",
-      "publishedAt": "2026-12-19T23:11:50Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip": {
       "name": "instagram-piko",
@@ -3178,10 +3170,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.3.mpp"
+        "crimera/patches-3.13.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.3"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
       ],
       "appliedPatches": [
         "Add settings",
@@ -3202,6 +3194,7 @@
         "Disable discover people",
         "Disable double tap like",
         "Disable explore",
+        "Disable feed auto-refresh",
         "Disable highlights",
         "Disable screenshot detection",
         "Disable stories",
@@ -3218,8 +3211,8 @@
         "Friendship status indicator",
         "Hidden chats",
         "Hide Reels comment bar",
-        "Hide Reels follow button",
         "Hide feed posts",
+        "Hide follow button",
         "Hide group creation button on sharesheet",
         "Hide hidden requests",
         "Hide like buttons",
@@ -3228,17 +3221,16 @@
         "Hide save buttons",
         "Hide share button",
         "Hide stories tray",
-        "Hide story follow button",
         "Hide suggested content",
         "Improve image viewing",
         "Inbox lock",
         "Limit feed to following profiles",
         "Loop story",
         "Make ephemeral media permanent",
-        "Mark as read after reply",
         "Mark chat as read manually",
-        "More options on post",
+        "More options",
         "More options on profile",
+        "Open Reels on Following",
         "Open links externally",
         "Pause Reels watch history",
         "Recommended flags",
@@ -3257,8 +3249,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260488",
-      "publishedAt": "2026-12-19T23:11:50Z"
+      "originBuild": "260502",
+      "publishedAt": "2026-12-22T19:57:04Z"
     },
     "truecaller-heval99-v26.49.9-arm-v7a.apk": {
       "name": "truecaller-heval99",
