@@ -27,13 +27,13 @@
     "stable_date": "2026-12-15T02:00:55Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.7.0-dev.14",
-    "beta_date": "2026-12-22T05:48:05Z",
+    "beta": "v2.7.0-dev.15",
+    "beta_date": "2026-12-22T08:24:10Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
-    "stable": "v2.6.0",
-    "stable_date": "2026-12-14T09:40:44Z"
+    "stable": "v2.7.0",
+    "stable_date": "2026-12-22T10:31:41Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.1-dev.1",
